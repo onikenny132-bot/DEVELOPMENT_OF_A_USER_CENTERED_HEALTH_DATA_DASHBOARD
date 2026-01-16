@@ -1,0 +1,33 @@
+INDIA EXCLUSION REPORT - MSc Health Dashboard Dissertation
+======================================================================
+
+Date: 2026-01-16 12:25:24
+
+DECISION: Exclude India from final analysis
+
+REASONS FOR EXCLUSION:
+1. DATA AVAILABILITY ISSUES:
+   - India has only 35 records in National_extract_V1_3.csv
+   - Temporal resolution: Only ['Year', 'Month'] available
+   - No weekly data available in OpenDengue extract
+
+2. INTERPOLATION FAILURE:
+   - Attempted to interpolate weekly data from monthly data
+   - Interpolation resulted in 0 weeks (NaT to NaT date range)
+   - This suggests issues with date parsing or data quality
+
+3. DATA QUALITY CONCERNS:
+   - Date range issues (1991-01-01 to 2025-01-01)
+   - Inconsistent temporal resolution compared to other countries
+   - Potential data quality/reporting issues
+
+4. METHODOLOGICAL CONSISTENCY:
+   - For robust time-series forecasting, consistent data is needed
+   - 3 other countries have actual weekly data
+   - Thailand successfully interpolated from monthly to weekly
+   - Including India would compromise model comparability
+
+RECOMMENDATION:
+  - Focus analysis on 4 countries with reliable weekly data
+  - Include this exclusion as a limitation in the methodology section
+  - Future work could focus on improving India data collection

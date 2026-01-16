@@ -1,0 +1,60 @@
+4-COUNTRY DENGUE DATASET SUMMARY - MSC DISSERTATION
+======================================================================
+
+Generated: 2026-01-16 12:27:33
+
+STUDY COUNTRIES:
+1. Brazil
+2. Mexico
+3. Thailand
+4. Philippines
+
+INDIA EXCLUSION:
+  India was excluded from the final analysis due to:
+  1. Insufficient weekly data in OpenDengue extract
+  2. Interpolation from monthly to weekly data failed
+  3. Data quality and consistency concerns
+  See 'india_exclusion_report.txt' for detailed documentation.
+
+WEEKLY DATASET (for time-series forecasting):
+  Total records: 2,080
+  File: weekly_dataset_4countries.csv
+  Date range: 2003-01-13 to 2025-02-24
+  Features: 22 columns
+
+COUNTRY-WISE WEEKLY DATA:
+  Brazil      : 416 weeks (9.0 years), 2015-01-12 to 2023-12-25
+  Mexico      : 676 weeks (20.9 years), 2003-01-13 to 2023-12-25
+  Thailand    : 841 weeks (16.1 years), 2009-01-19 to 2025-02-24
+  Philippines : 147 weeks (10.8 years), 2013-01-14 to 2023-11-13
+
+FEATURES CREATED:
+  Lag features: 8 (lags: 1, 2, 3, 4, 8, 12, 26, 52 weeks)
+  Time features: week_of_year, month, quarter, year
+  Seasonal features: year_sin, year_cos
+  GHO covariates: 5
+    - hospital_beds: 100.0% coverage
+    - medical_doctors: 100.0% coverage
+    - diabetes_prevalence: 100.0% coverage
+    - sanitation_safely_managed: 100.0% coverage
+    - sanitation_basic: 100.0% coverage
+
+ADDITIONAL DATASETS:
+  Monthly dataset: 207 records (monthly_dataset_4countries.csv)
+  Yearly dataset: 184 records (yearly_dataset_4countries.csv)
+
+DISSERTATION CHAPTER STRUCTURE SUGGESTION:
+  Chapter 4: Methods and Results
+  4.1 Data Preparation and Feature Engineering
+  4.2 Weekly Forecasting Models (4 countries)
+  4.3 Model Performance Comparison
+  4.4 SHAP Explainability Analysis with GHO Covariates
+  4.5 Discussion of India Exclusion
+
+FILES CREATED:
+  1. weekly_dataset_4countries.csv - Main forecasting dataset
+  2. monthly_dataset_4countries.csv - Trend analysis dataset
+  3. yearly_dataset_4countries.csv - Comparative analysis dataset
+  4. prophet_[country]_weekly.csv - Prophet input for each country
+  5. xgboost_[country]_weekly.csv - XGBoost input for each country
+  6. india_exclusion_report.txt - Documentation for India exclusion

@@ -1,0 +1,84 @@
+======================================================================
+MODELING REPORT
+======================================================================
+Generated: 2026-01-16 13:21:07
+
+1. MODELING OVERVIEW
+--------------------------------------------------
+Countries modeled: 4
+Models implemented: Prophet (time-series) and XGBoost (ML)
+Total training records: 2,080
+
+2. MODEL PERFORMANCE SUMMARY
+--------------------------------------------------
+
+Brazil:
+  Prophet:  MAE=65,119.0, R²=-1.249
+  XGBoost: MAE=7,650.8, R²=0.903
+
+Mexico:
+  Prophet:  MAE=11,934.6, R²=-11.434
+  XGBoost: MAE=473.4, R²=0.943
+
+Thailand:
+  Prophet:  MAE=2,050.8, R²=-2.589
+  XGBoost: MAE=357.2, R²=0.826
+
+Philippines:
+  Prophet:  MAE=6,674.3, R²=-36.192
+  XGBoost: MAE=729.3, R²=0.326
+
+3. KEY FINDINGS
+--------------------------------------------------
+
+Best performing model by country:
+  Brazil      : XGBoost  (R²=0.903)
+  Mexico      : XGBoost  (R²=0.943)
+  Thailand    : XGBoost  (R²=0.826)
+  Philippines : XGBoost  (R²=0.326)
+
+4. SHAP ANALYSIS INSIGHTS
+--------------------------------------------------
+
+Brazil - Top influential features:
+  • dengue_cases_lag_1
+  • dengue_cases_lag_2
+  • dengue_cases_lag_8
+
+Mexico - Top influential features:
+  • dengue_cases_lag_1
+  • dengue_cases_lag_2
+  • year_cos
+
+Thailand - Top influential features:
+  • dengue_cases_lag_1
+  • dengue_cases_lag_2
+  • dengue_cases_lag_4
+
+Philippines - Top influential features:
+  • dengue_cases_lag_1
+  • dengue_cases_lag_2
+  • dengue_cases_lag_26
+
+5. DASHBOARD PREPARATION
+--------------------------------------------------
+All models trained and saved
+Future forecasts generated (52 weeks ahead)
+Dashboard data structure created
+Visualizations prepared for all components
+
+6. FILES GENERATED
+--------------------------------------------------
+Models saved to: C:\MSc_Health_Dashboard_V2\results\models/
+Visualizations saved to: C:\MSc_Health_Dashboard_V2\results\figures/
+Forecasts saved for dashboard integration
+All predictions and metrics exported as CSV
+
+7. RECOMMENDATIONS
+--------------------------------------------------
+1. Include model comparison in results chapter
+2. Discuss SHAP findings for explainable AI section
+3. Use visualizations to illustrate seasonal patterns
+4. Reference data quality and preprocessing steps
+5. Highlight methodological choices in modeling
+6. Discuss limitations and future work

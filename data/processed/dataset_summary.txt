@@ -1,0 +1,34 @@
+DENGUE FORECASTING DATASET SUMMARY
+==================================================
+
+Generated: 2026-01-16 12:54:59
+
+ANALYSIS COUNTRIES:
+1. Brazil
+2. Mexico
+3. Thailand
+4. Philippines
+
+INDIA EXCLUSION:
+  India was excluded due to insufficient weekly data and interpolation issues.
+  See 'india_exclusion_report.txt' for detailed documentation.
+
+WEEKLY DATASET:
+  Total records: 2,080
+  Date range: 2003-01-13 to 2025-02-24
+  Features: 22 columns
+
+COUNTRY DATA COVERAGE:
+  Brazil: 416 weeks (9.0 years)
+  Mexico: 676 weeks (20.9 years)
+  Thailand: 841 weeks (16.1 years)
+  Philippines: 147 weeks (10.8 years)
+
+FEATURES CREATED:
+  Lag features: 8 (lags: 1, 2, 3, 4, 8, 12, 26, 52 weeks)
+  Time features: week_of_year, month, quarter
+  Seasonal features: year_sin, year_cos
+
+ADDITIONAL DATASETS:
+  Monthly dataset: 207 records
+  Yearly dataset: 184 records

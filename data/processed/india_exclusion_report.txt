@@ -1,0 +1,27 @@
+INDIA EXCLUSION REPORT - Dengue Forecasting Analysis
+======================================================================
+
+Date: 2026-01-16 12:53:48
+
+DECISION: Exclude India from analysis
+
+REASONS FOR EXCLUSION:
+1. DATA AVAILABILITY ISSUES:
+   - India has only 35 records in National_extract_V1_3.csv
+   - Temporal resolution: Only ['Year', 'Month'] available
+   - No weekly data available in OpenDengue extract
+
+2. INTERPOLATION FAILURE:
+   - Attempted to interpolate weekly data from monthly data
+   - Interpolation resulted in 0 weeks
+   - Date parsing or data quality issues
+
+3. DATA QUALITY CONCERNS:
+   - Date range issues
+   - Inconsistent temporal resolution
+   - Potential data quality/reporting issues
+
+4. METHODOLOGICAL CONSISTENCY:
+   - For robust time-series forecasting, consistent data is needed
+   - 3 other countries have actual weekly data
+   - Thailand successfully interpolated from monthly to weekly
